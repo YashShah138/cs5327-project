@@ -1,3 +1,11 @@
+"""Unit tests of the code-side validators that reject bad LLM output before it is used.
+
+These check number grounding (dates and hour labels are not quantities; invented dollars fail),
+that the parsed VaR limit appears in the request and the node is HB_NORTH, the initial 50 MW
+tranche rules, revisions that may cut only flagged hours, and the uniform-cut fallback when
+the risk diagnostic has no targeted cut.
+"""
+
 import pytest
 
 from gridagent import nodes

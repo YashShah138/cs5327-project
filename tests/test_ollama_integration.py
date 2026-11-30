@@ -1,4 +1,8 @@
-"""Live checks against the local Ollama model. Skipped when Ollama is not running."""
+"""Live checks against the local Ollama model. Skipped when Ollama is not running.
+
+The intake call must parse the case-study request into a virtual-bid job for 2026-09-21,
+hours ending 17 to 20, with a $50,000 95% VaR limit.
+"""
 
 import pytest
 

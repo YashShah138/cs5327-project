@@ -39,6 +39,7 @@ def main(argv: list[str] | None = None) -> None:
 
     sub.add_parser("graph", help="print the LangGraph as Mermaid")
     sub.add_parser("serve-risk", help="run the Quantitative Risk MCP server on stdio")
+    sub.add_parser("gui", help="open the Streamlit web GUI (needs: pip install -e '.[gui]')")
 
     a = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO if a.verbose else logging.WARNING, format="%(levelname)s %(name)s: %(message)s")
@@ -76,6 +77,12 @@ def main(argv: list[str] | None = None) -> None:
         from .nodes import Pipeline
 
         print(build_graph(Pipeline(None, None, None, Path("."))).get_graph().draw_mermaid())
+    elif a.cmd == "gui":
+        import subprocess
+        import sys
+
+        gui = Path(__file__).with_name("gui.py")
+        raise SystemExit(subprocess.call([sys.executable, "-m", "streamlit", "run", str(gui)]))
     elif a.cmd == "serve-risk":
         from .risk_server import main as serve
 

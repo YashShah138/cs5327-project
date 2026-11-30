@@ -1,3 +1,9 @@
+"""Shared fixtures: the synthetic dataset, an in-process risk client, and a scripted LLM.
+
+The scripted model returns queued objects (or callables of the prompt) so graph tests can
+drive PASS, revision, and fail-safe paths without Ollama. Validators still run.
+"""
+
 from __future__ import annotations
 
 import pandas as pd

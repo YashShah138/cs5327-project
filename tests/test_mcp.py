@@ -1,4 +1,8 @@
-"""Exercise the real MCP stdio transport against the server on a synthetic dataset."""
+"""Exercise the real MCP stdio transport against the server on a synthetic dataset.
+
+These check that the three risk tools are advertised, that historical VaR over stdio matches
+the in-process library on the same window, and that a node other than HB_NORTH is rejected.
+"""
 
 import pytest
 

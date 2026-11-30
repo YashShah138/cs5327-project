@@ -1,3 +1,11 @@
+"""Property checks on the deterministic VaR math (fixed spreads, no LLM).
+
+These check the percentile definition, positive homogeneity, the uniform scale that lands on
+the limit, that the high-volatility hour drives the tail and its cut is the smallest that
+clears the limit, the zero and already-compliant schedules, CVaR being at least VaR, and a
+seeded Monte Carlo that repeats and floors the jump probability.
+"""
+
 import numpy as np
 import pandas as pd
 import pytest

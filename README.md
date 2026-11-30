@@ -119,6 +119,26 @@ Each run writes to its output directory:
 * `audit_trail.json` — every handoff payload, the analyst's chain of thought, ReAct tool calls, critiques
 * `risk_alert.txt` — only when the fail-safe fires
 
+### Web GUI
+
+```bash
+uv pip install --python .venv -e ".[gui]"       # adds Streamlit
+.venv/bin/gridagent gui                         # opens http://localhost:8501
+```
+
+Build a request from a form (date, hours ending, VaR limit) or type one yourself, pick a notice, then click
+**Run the agents**. Each step streams live as it runs. The results page then shows:
+
+* a verdict banner: approved, or fail-safe with every bid at 0 MW
+* the trades for each hour in plain English, e.g. "BUY 50 MW day-ahead, SELL 50 MW real-time"
+* **Δ$ per hour** = MW × (real-time − day-ahead price), both expected and, when the date's prices are in
+  the dataset, actual. Actual values are hindsight that the agents never see.
+* how each reflection cycle changed the MW and the $, and the VaR at each check
+* a step-by-step trace showing the analyst's reasoning, the MCP tool calls, the router verdicts and the critiques
+* download buttons for the output files
+
+GUI runs are saved to `outputs/gui/<timestamp>/`, which git ignores.
+
 ## Results (real ERCOT data, `qwen2.5:7b`)
 
 The case study's figures (VaR $62,450 → $43,800, etc.) were illustrative. Everything below is computed from real
@@ -204,6 +224,7 @@ src/gridagent/
   backtest.py      14-day holdout evaluation
   stress.py        edge-case stress tests
   cli.py           `gridagent` command
+  gui.py           Streamlit web GUI (`gridagent gui`)
 tests/             pytest suite (scripted LLM for graph routing, real MCP stdio transport, live Ollama check)
 data/              cached ERCOT dataset
 outputs/           generated results (scenario, backtests, stress)

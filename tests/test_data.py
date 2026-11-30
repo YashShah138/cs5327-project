@@ -1,3 +1,10 @@
+"""Checks on the dataset helpers and generated notices, using the synthetic frame (no live pull).
+
+These cover the DST fall-back hour map, the clear-sky solar shape, schema and spread identity,
+the look-back window ending the day before the trade date, features taken from D-1 only,
+notice severity from the net-load percentile, and the on-disk cache when one is already present.
+"""
+
 import pandas as pd
 
 from gridagent import data, notices
