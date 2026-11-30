@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-09",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 3998.16,
+ "var_limit": 4000.0,
+ "status": "PASS",
+ "risk_checks": 2,
+ "reflection_cycles_used": 1,
+ "expected_pnl": -180.9,
+ "total_mwh": 160.0,
+ "cvar_95": 6459.88,
+ "mc_var_95": null,
+ "thesis": "Real-time prices will exceed day-ahead prices in each target hour due to high temperatures driving net load to near the 86th percentile of the trailing window, with a significant increase in net load and a decline in solar output, leading to a higher risk of supply constraints.",
+ "confidence": "HIGH",
+ "window": {
+  "start": "2026-06-11",
+  "end": "2026-09-08"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

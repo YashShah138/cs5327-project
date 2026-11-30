@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-15",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 3998.16,
+ "var_limit": 4000.0,
+ "status": "PASS",
+ "risk_checks": 2,
+ "reflection_cycles_used": 1,
+ "expected_pnl": -24.2,
+ "total_mwh": 160.0,
+ "cvar_95": 6459.88,
+ "mc_var_95": null,
+ "thesis": "RT prices will exceed DA prices at 17:00 due to a significant increase in net load, but the spread is not as pronounced as at 19:00. At 18:00, RT prices will exceed DA prices as the net load continues to rise and the supply deficit becomes more acute. At 19:00, RT prices will exceed DA prices due to the highest net load and the most acute supply deficit. At 20:00, RT prices will exceed DA prices as the net load starts to decline but the supply deficit remains acute.",
+ "confidence": "HIGH",
+ "window": {
+  "start": "2026-06-17",
+  "end": "2026-09-14"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

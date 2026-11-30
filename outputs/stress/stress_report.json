@@ -1,0 +1,69 @@
+{
+ "trade_date": "2026-09-21",
+ "schedule_mw": {
+  "HE17": 50.0,
+  "HE18": 50.0,
+  "HE19": 50.0,
+  "HE20": 50.0
+ },
+ "total_mwh": 200.0,
+ "var_limit": 50000.0,
+ "var_blind_spots": {
+  "historical_var_95": 7014.64,
+  "historical_cvar_95": 9944.15,
+  "monte_carlo_var_95": 7950.25,
+  "monte_carlo_cvar_95": 9968.31,
+  "mc_jump_probability": 0.0278,
+  "mc_to_hist_ratio": 1.133
+ },
+ "static_window": {
+  "spring_window": "2026-03-02..2026-05-30",
+  "summer_window": "2026-06-23..2026-09-20",
+  "spring_var_95": 4708.87,
+  "summer_var_95": 7014.64,
+  "summer_days_breaching_spring_var": 10,
+  "summer_days": 90,
+  "summer_worst_day_loss": 12302.87
+ },
+ "black_swans": {
+  "rt_at_cap_5000": {
+   "spread_usd_mwh": {
+    "HE17": 4965.47,
+    "HE18": 4962.65,
+    "HE19": 4948.96,
+    "HE20": 4932.26
+   },
+   "pnl": 990467.02,
+   "loss_vs_historical_var": null,
+   "breaches_limit": false
+  },
+  "da_premium_collapse_2000_to_50": {
+   "spread_usd_mwh": {
+    "HE17": -1950.0,
+    "HE18": -1950.0,
+    "HE19": -1950.0,
+    "HE20": -1950.0
+   },
+   "pnl": -390000.0,
+   "loss_vs_historical_var": 55.6,
+   "breaches_limit": true
+  },
+  "worst_2026_spread_per_hour_combined": {
+   "spread_usd_mwh": {
+    "HE17": -171.37,
+    "HE18": -362.24,
+    "HE19": -189.54,
+    "HE20": -236.77
+   },
+   "pnl": -47995.87,
+   "loss_vs_historical_var": 6.84,
+   "breaches_limit": false
+  }
+ },
+ "var_backtest_exceptions": {
+  "days": 242,
+  "exceptions": 17,
+  "exception_rate": 0.0702,
+  "expected_rate": 0.05
+ }
+}

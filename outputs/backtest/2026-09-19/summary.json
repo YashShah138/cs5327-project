@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-19",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 1464.22,
+ "var_limit": 50000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": 205.25,
+ "total_mwh": 25.0,
+ "cvar_95": 2004.08,
+ "mc_var_95": null,
+ "thesis": "NEUTRAL, NEUTRAL, NEUTRAL, VIRTUAL_DEMAND (expect RT > DA: buy DA, sell RT)",
+ "confidence": "MEDIUM",
+ "window": {
+  "start": "2026-06-21",
+  "end": "2026-09-18"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

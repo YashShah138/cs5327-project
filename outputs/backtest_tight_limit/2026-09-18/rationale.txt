@@ -1,0 +1,10 @@
+[FINAL VIRTUAL BID SCHEDULE - ERCOT HB_NORTH - 2026-09-18]
+HE17: 0 MW (Neutral)  (Expected Spread: -3.25 $/MWh)
+HE18: 0 MW (Neutral)  (Expected Spread: -1.79 $/MWh)
+HE19: 0 MW (Neutral)  (Expected Spread: -0.72 $/MWh)
+HE20: 0 MW (Neutral)  (Expected Spread: +8.21 $/MWh)
+Portfolio 95% Historical VaR: $-0.00 vs limit $4,000.00 (cleared after 1 risk check(s), 0 reflection cycle(s))
+Expected P&L: $0.00
+
+Rationale:
+The market thesis indicates no clear edge for real-time prices to exceed day-ahead prices during the specified hours, leading to neutral positions. The risk-verified virtual bid schedule shows no bids placed, with expected P&L of $0.00 across all hours. The VaR of $0.00 is well within the limit of $4,000.00, and 0 reflection cycles were used, ensuring the schedule adheres to the risk parameters.

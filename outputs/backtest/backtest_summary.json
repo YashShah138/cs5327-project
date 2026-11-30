@@ -1,0 +1,50 @@
+{
+ "node": "HB_NORTH",
+ "start": "2026-09-08",
+ "end": "2026-09-21",
+ "hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_limit": 50000.0,
+ "days": 14,
+ "days_traded": 12,
+ "errors": 0,
+ "fail_safe_days": 0,
+ "risk_limit_compliance_pct": 100.0,
+ "var_exceptions": 3,
+ "avg_reflection_cycles": 0.0,
+ "agent": {
+  "cumulative_pnl": 22703.94,
+  "mean_daily_pnl": 1621.71,
+  "std_daily_pnl": 6106.24,
+  "sharpe_daily": 0.266,
+  "sharpe_annualized": 5.074,
+  "max_drawdown": -5040.25,
+  "hit_rate": 0.25
+ },
+ "benchmark_naive_50mw_all_hours": {
+  "cumulative_pnl": 72415.99,
+  "mean_daily_pnl": 5172.57,
+  "std_daily_pnl": 21024.94,
+  "sharpe_daily": 0.246,
+  "sharpe_annualized": 4.7,
+  "max_drawdown": -24955.63,
+  "hit_rate": 0.286,
+  "risk_limit_compliance_pct": 100.0
+ },
+ "benchmark_flat": {
+  "cumulative_pnl": 0.0,
+  "mean_daily_pnl": 0.0,
+  "std_daily_pnl": 0.0,
+  "sharpe_daily": null,
+  "sharpe_annualized": null,
+  "max_drawdown": 0.0,
+  "hit_rate": null
+ },
+ "model": "qwen2.5:7b",
+ "data_source": "gridstatus:ercot",
+ "notices": "generated"
+}

@@ -1,0 +1,32 @@
+[project]
+name = "gridagent"
+version = "0.1.0"
+description = "Hybrid agentic ERCOT virtual-bidding decision support with deterministic VaR risk guardrails"
+requires-python = ">=3.11"
+dependencies = [
+    "gridstatus>=0.30",
+    "langgraph>=1.0",
+    "langchain-ollama>=1.0",
+    "langchain-core>=1.0",
+    "mcp>=2.0",
+    "pydantic>=2.7",
+    "pandas>=2.2",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+gridagent = "gridagent.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gridagent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["ollama: integration tests that need a running Ollama server with the configured model"]

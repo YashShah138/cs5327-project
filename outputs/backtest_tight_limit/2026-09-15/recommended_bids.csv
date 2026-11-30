@@ -1,0 +1,5 @@
+hour,side,volume_mw,expected_spread_usd_mwh
+17,BUY_DA_SELL_RT,50,-2.97
+18,BUY_DA_SELL_RT,50,-1.48
+19,BUY_DA_SELL_RT,30,-1.23
+20,BUY_DA_SELL_RT,30,7.84

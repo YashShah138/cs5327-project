@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-08",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 832.13,
+ "var_limit": 4000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": -80.5,
+ "total_mwh": 25.0,
+ "cvar_95": 1326.29,
+ "mc_var_95": null,
+ "thesis": "Real-time prices will exceed day-ahead prices in the 19:00 hour due to high net load and declining solar output, creating a supply-demand imbalance.",
+ "confidence": "MEDIUM",
+ "window": {
+  "start": "2026-06-10",
+  "end": "2026-09-07"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

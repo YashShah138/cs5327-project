@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-21",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 7014.64,
+ "var_limit": 50000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": 122.5,
+ "total_mwh": 200.0,
+ "cvar_95": 9944.15,
+ "mc_var_95": null,
+ "thesis": "Given the high temperatures, the forced outage, and the rising net load, RT prices are expected to exceed DA prices in each of the target hours. The confidence is HIGH due to the concrete supply shock and the rising net load conditions.",
+ "confidence": "HIGH",
+ "window": {
+  "start": "2026-06-23",
+  "end": "2026-09-20"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "provided",
+ "rationale_source": "llm"
+}

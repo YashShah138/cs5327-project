@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-17",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 1031.03,
+ "var_limit": 4000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": -18.0,
+ "total_mwh": 25.0,
+ "cvar_95": 1365.62,
+ "mc_var_95": null,
+ "thesis": "In the 17th hour, the net load is forecasted to be 70,814 MW, which is the highest among the target hours, indicating a tight supply-demand balance. In the 18th hour, the net load is forecasted to be 75,857 MW, and in the 19th hour, it is forecasted to be 79,951 MW, the highest among the target hours. In the 20th hour, the net load is forecasted to be 81,228 MW, which is the peak net load forecast. Given the tight supply-demand balance and the highest net load in the 19th hour, real-time prices are expected to exceed day-ahead prices in the 19th hour. In the 17th and 18th hours, the net load is rising, but the conditions are not as tight as in the 19th hour, so the thesis is NEUTRAL. In the 20th hour, the net load is the highest, but the conditions are expected to ease as the evening progresses, so the thesis is NEUTRAL.",
+ "confidence": "MEDIUM",
+ "window": {
+  "start": "2026-06-19",
+  "end": "2026-09-16"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}
