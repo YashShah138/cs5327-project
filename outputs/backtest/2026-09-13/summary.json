@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-13",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 1283.7,
+ "var_limit": 50000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": 201.75,
+ "total_mwh": 25.0,
+ "cvar_95": 1930.31,
+ "mc_var_95": null,
+ "thesis": "At 17:00, the net load is rising but not yet at the trailing window's peak, so the market is neutral. At 18:00, the net load is rising, but the trailing window's peak net load is not yet reached, so the market is neutral. At 19:00, the net load is rising, and the trailing window's peak net load is close, but not yet reached, so the market is neutral. At 20:00, the net load is at its peak, and the trailing window's peak net load is reached, indicating a critical supply and demand balance, so the market is buy DA, sell RT.",
+ "confidence": "MEDIUM",
+ "window": {
+  "start": "2026-06-15",
+  "end": "2026-09-12"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

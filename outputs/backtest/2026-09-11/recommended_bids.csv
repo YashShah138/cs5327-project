@@ -1,0 +1,5 @@
+hour,side,volume_mw,expected_spread_usd_mwh
+17,NEUTRAL,0,-3.46
+18,NEUTRAL,0,-2.69
+19,NEUTRAL,0,-3.03
+20,BUY_DA_SELL_RT,25,7.25

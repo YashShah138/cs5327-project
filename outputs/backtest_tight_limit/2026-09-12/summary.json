@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-12",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": -0.0,
+ "var_limit": 4000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": 0.0,
+ "total_mwh": 0.0,
+ "cvar_95": -0.0,
+ "mc_var_95": null,
+ "thesis": "At 17, the net load is 69,452 MW, and the previous day's DA price was 32.73, with no specific supply issues, so the bias is NEUTRAL. At 18, the net load is 73,821 MW, and the previous day's DA price was 37.62, with rising net load and higher DA price, but no specific supply shock, so the bias is NEUTRAL. At 19, the net load is 76,125 MW, and the previous day's DA price was 52.69, with high net load and high DA price, but no specific supply shock, so the bias is NEUTRAL. At 20, the net load is 77,580 MW, and the previous day's DA price was 56.0, with peak net load and high DA price, but no specific supply shock, so the bias is NEUTRAL.",
+ "confidence": "LOW",
+ "window": {
+  "start": "2026-06-14",
+  "end": "2026-09-11"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

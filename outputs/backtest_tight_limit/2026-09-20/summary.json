@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-20",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": -0.0,
+ "var_limit": 4000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": 0.0,
+ "total_mwh": 0.0,
+ "cvar_95": -0.0,
+ "mc_var_95": null,
+ "thesis": "At 17 hours, the net load is rising and close to the trailing window peak, indicating a potential for RT prices to exceed DA prices due to the acute supply deficit. At 18 and 19 hours, the net load is decreasing and close to the trailing window peak, suggesting a neutral market condition. At 20 hours, the net load is at the trailing window peak, but the trailing window peak is not a significant shock, indicating a neutral market condition.",
+ "confidence": "LOW",
+ "window": {
+  "start": "2026-06-22",
+  "end": "2026-09-19"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

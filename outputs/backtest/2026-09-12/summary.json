@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-12",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 0.0,
+ "var_limit": 50000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": 0.0,
+ "total_mwh": 0.0,
+ "cvar_95": 0.0,
+ "mc_var_95": null,
+ "thesis": "At 17, the rising net load and acute supply deficit suggest a potential for RT prices to exceed DA prices, but the conditions are not as tight as in previous hours, and there is no specific supply shock, resulting in a NEUTRAL stance.",
+ "confidence": "MEDIUM",
+ "window": {
+  "start": "2026-06-14",
+  "end": "2026-09-11"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

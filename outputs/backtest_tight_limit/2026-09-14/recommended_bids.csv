@@ -1,0 +1,5 @@
+hour,side,volume_mw,expected_spread_usd_mwh
+17,NEUTRAL,0,-3.59
+18,NEUTRAL,0,-2.58
+19,NEUTRAL,0,-2.73
+20,NEUTRAL,0,8.08

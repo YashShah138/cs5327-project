@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-21",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 495.16,
+ "var_limit": 4000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": -81.25,
+ "total_mwh": 25.0,
+ "cvar_95": 678.67,
+ "mc_var_95": null,
+ "thesis": "At 17 hours, the net load is high and close to the trailing window peak, suggesting RT prices may exceed DA prices. At 18 and 19 hours, the net load is still high but the trailing window peak is not as close, making the situation less certain. At 20 hours, the net load is at the trailing window peak, but the forecasted peak is slightly higher, making the situation less certain.",
+ "confidence": "MEDIUM",
+ "window": {
+  "start": "2026-06-23",
+  "end": "2026-09-20"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

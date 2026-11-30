@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-15",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 5584.38,
+ "var_limit": 50000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": 108.0,
+ "total_mwh": 200.0,
+ "cvar_95": 8816.3,
+ "mc_var_95": null,
+ "thesis": "buy DA, sell RT for 17:00, 18:00, 19:00, 20:00 CDT",
+ "confidence": "HIGH",
+ "window": {
+  "start": "2026-06-17",
+  "end": "2026-09-14"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

@@ -1,0 +1,10 @@
+[FINAL VIRTUAL BID SCHEDULE - ERCOT HB_NORTH - 2026-09-10]
+HE17: 0 MW (Neutral)  (Expected Spread: -3.46 $/MWh)
+HE18: 0 MW (Neutral)  (Expected Spread: -2.69 $/MWh)
+HE19: 0 MW (Neutral)  (Expected Spread: -3.03 $/MWh)
+HE20: +25 MW  (Expected Spread: +7.25 $/MWh)
+Portfolio 95% Historical VaR: $1,173.40 vs limit $50,000.00 (cleared after 1 risk check(s), 0 reflection cycle(s))
+Expected P&L: $181.25
+
+Rationale:
+The risk-verified virtual bid schedule is based on a medium confidence thesis that the 20th hour will see real-time prices exceed day-ahead prices due to above-normal demand and an acute supply deficit. The schedule includes a 25 MW buy day-ahead (DA) sell real-time (RT) position in the 20th hour, with no positions in the other hours. The expected P&L is $181.25, and the portfolio VaR at 95% is $1,173.4, which is well below the limit of $50,000.0, ensuring risk is managed within acceptable bounds. The schedule uses 0 reflection cycles, as the conditions are not extreme.

@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-19",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": -0.0,
+ "var_limit": 4000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": 0.0,
+ "total_mwh": 0.0,
+ "cvar_95": -0.0,
+ "mc_var_95": null,
+ "thesis": "In the 17th hour, the net load is rising but not yet at its peak, and the trailing window peak is higher, so the physical supply deficit is not yet acute, resulting in a NEUTRAL stance. In the 18th hour, the net load is still rising, but the trailing window peak is higher, so the physical supply deficit is not yet acute, resulting in a NEUTRAL stance. In the 19th hour, the net load is at its peak, and the trailing window peak is slightly higher, indicating a physical supply deficit, but the overall conditions are tight, resulting in a NEUTRAL stance. In the 20th hour, the net load is decreasing, and the trailing window peak is higher, so the physical supply deficit is not acute, resulting in a NEUTRAL stance.",
+ "confidence": "LOW",
+ "window": {
+  "start": "2026-06-21",
+  "end": "2026-09-18"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}

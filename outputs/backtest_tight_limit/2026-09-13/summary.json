@@ -1,0 +1,30 @@
+{
+ "node": "HB_NORTH",
+ "date": "2026-09-13",
+ "target_hours": [
+  17,
+  18,
+  19,
+  20
+ ],
+ "var_95": 1283.7,
+ "var_limit": 4000.0,
+ "status": "PASS",
+ "risk_checks": 1,
+ "reflection_cycles_used": 0,
+ "expected_pnl": 201.75,
+ "total_mwh": 25.0,
+ "cvar_95": 1930.31,
+ "mc_var_95": null,
+ "thesis": "At 17:00, the net load is forecast to increase, but the conditions are not as tight, so the market thesis is NEUTRAL. At 18:00, the net load is expected to rise significantly, but the conditions are still not as tight, so the market thesis is NEUTRAL. At 19:00, the net load is forecast to increase, but the conditions are not as tight, so the market thesis is NEUTRAL. At 20:00, the net load is forecast to peak, and the trailing window's peak net load is the same as the forecasted peak net load, making it likely that real-time prices will exceed day-ahead prices, so the market thesis is VIRTUAL_DEMAND (buy DA, sell RT).",
+ "confidence": "MEDIUM",
+ "window": {
+  "start": "2026-06-15",
+  "end": "2026-09-12"
+ },
+ "data_source": "gridstatus:ercot",
+ "solar_source": "modeled",
+ "model": "qwen2.5:7b",
+ "notice_source": "generated",
+ "rationale_source": "llm"
+}
